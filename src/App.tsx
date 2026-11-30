@@ -146,6 +146,10 @@ export default function App() {
           <span className="l1">{['We', 'build,', 'manage', '&', 'grow', 'social', 'media'].map((w, i) => <Wr key={i} i={i}>{w}</Wr>)}</span>
           <span className="l2">{['for', <em key="b">brands</em>, 'and', 'the', <em key="p">people</em>, 'behind', 'them.'].map((w, i) => <Wr key={i} i={i + 7}>{w}</Wr>)}</span></h1>
         <p className="hero-tagline"><svg className="swoosh" viewBox="0 0 600 22" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 13 C 110 2, 230 21, 350 9 S 520 5, 596 12" /></svg><em>{c.brand.tagline}</em></p>
+        <div className="hero-cta" data-reveal>
+          <a className="pill dark" href="https://www.chillchai.in/planner/">find your 2027 north star<Arrow /></a>
+          <a className="pill gold" href="https://n1unui-yc.myshopify.com/products/girls-who-get-sht-done-2027-planner" target="_blank" rel="noreferrer">buy the planner · ₹799<Arrow /></a>
+        </div>
         <p className="hero-social" aria-label="Social links"><a href="https://www.instagram.com/chillchai/" target="_blank" rel="noreferrer">Instagram</a><a href="https://www.youtube.com/@chillchai" target="_blank" rel="noreferrer">YouTube</a></p>
         <a className="scroll-cue" href="#services">Scroll<span aria-hidden="true">↓</span></a>
       </section>
