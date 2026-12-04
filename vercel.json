@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/products/:path*", "destination": "https://shop.chillchai.in/products/:path*", "permanent": false },
+    { "source": "/collections/:path*", "destination": "https://shop.chillchai.in/collections/:path*", "permanent": false },
+    { "source": "/cart", "destination": "https://shop.chillchai.in/cart", "permanent": false }
+  ]
+}
