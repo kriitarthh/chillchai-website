@@ -208,4 +208,4 @@ html.has-cursor,html.has-cursor a,html.has-cursor button{cursor:none}html.has-cu
 @media(max-width:560px){.stat-line,.steps{grid-template-columns:1fr}.brand span{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
-.top nav .nav-planner span{color:var(--accent);font-size:.85em;margin-left:2px}
+.top nav .nav-planner{background:var(--gold);color:var(--ink)}.top nav .nav-planner:hover{background:color-mix(in srgb,var(--gold) 82%,#fff)}.top nav .nav-planner span{font-size:.85em;margin-left:2px}
