@@ -135,7 +135,7 @@ export default function App() {
     <div className="sun" aria-hidden="true"><Sunburst /></div>
     <a className="skip" href="#main">{c.ui.skip}</a>
     <header className="top"><Brand />
-      <nav className={menu ? 'open' : ''} id="navigation" aria-label="Main navigation">{NAV.map(([l, id]) => <a key={id} href={`#${id}`} onClick={() => setMenu(false)}>{l}</a>)}<a className="nav-planner" href="/planner/">2027 Planner <span aria-hidden="true">✦</span></a></nav>
+      <nav className={menu ? 'open' : ''} id="navigation" aria-label="Main navigation">{NAV.map(([l, id]) => <a key={id} href={`#${id}`} onClick={() => setMenu(false)}>{l}</a>)}<a className="nav-planner" href="https://shop.chillchai.in/">2027 Planner <span aria-hidden="true">✦</span></a></nav>
       <a className="pill dark talk" href="#contact">{c.ui.talk}<Arrow /></a>
       <button className="menu-btn" aria-expanded={menu} aria-controls="navigation" onClick={() => setMenu(!menu)}>{menu ? 'Close' : 'Menu'}</button>
     </header>
