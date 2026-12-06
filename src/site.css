@@ -208,5 +208,4 @@ html.has-cursor,html.has-cursor a,html.has-cursor button{cursor:none}html.has-cu
 @media(max-width:560px){.stat-line,.steps{grid-template-columns:1fr}.brand span{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
-.hero-cta{display:flex;gap:12px 14px;flex-wrap:wrap;justify-content:center;margin:26px auto 0;position:relative;z-index:3}
-@media (max-width:600px){.hero-cta{flex-direction:column;align-items:stretch}.hero-cta .pill{justify-content:center}}
+.top nav .nav-planner span{color:var(--accent);font-size:.85em;margin-left:2px}
